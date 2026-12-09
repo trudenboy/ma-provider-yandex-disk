@@ -5,6 +5,14 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.11] - 2026-12-09
+
+### Changed
+
+- Removed the redundant `tier` field from `manifest.json` to match Music Assistant's built-in provider schema.
+- Aligned library sync options with Music Assistant's Local files provider so new shared options appear automatically while keeping the supported content types restricted to music, audiobooks and podcasts.
+- Declared supported media types in `manifest.json` so Yandex Disk appears in Music Assistant Marketplace filters.
+
 ## [1.0.10] - 2026-10-06
 
 ### Removed
@@ -172,4 +180,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Reverse-synced upstream PR #6904 (WIP)
 - Reverse-synced upstream PR #6914 (WIP)
 - Reverse-synced upstream PR #7383 (WIP)
-- Reverse-synced upstream PR #8629 (WIP)
+- Reverse-synced upstream PR #7575 (WIP)

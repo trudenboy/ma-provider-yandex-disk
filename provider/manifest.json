@@ -5,12 +5,7 @@
   "description": "Stream music, audiobooks and podcasts stored on Yandex Disk",
   "documentation": "https://music-assistant.io/music-providers/yandex-disk/",
   "codeowners": ["@trudenboy"],
-<<<<<<< provider
-  "tier": "community",
-||||||| upstream-base
-=======
   "provides": ["artist", "album", "track", "playlist", "audiobook", "podcast"],
->>>>>>> upstream-head
   "credits": [
     "[yadisk](https://github.com/ivknv/yadisk)"
   ],
