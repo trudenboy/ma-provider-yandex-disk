@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Removed the redundant `tier` field from `manifest.json` to match Music Assistant's built-in provider schema.
 - Aligned library sync options with Music Assistant's Local files provider so new shared options appear automatically while keeping the supported content types restricted to music, audiobooks and podcasts.
+- Declared supported media types in `manifest.json` so Yandex Disk appears in Music Assistant Marketplace filters.
 
 ## [1.0.10] - 2026-10-06
 
